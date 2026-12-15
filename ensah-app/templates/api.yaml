@@ -46,7 +46,7 @@ spec:
         readinessProbe:
           httpGet:
             path: /api/health
-            port: 8000
+            port: 9999
           periodSeconds: 5
         livenessProbe:
           httpGet:
