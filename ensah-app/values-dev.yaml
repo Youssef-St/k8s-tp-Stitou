@@ -1,7 +1,7 @@
 api:
   image:
     repository: ghcr.io/youssef-st/ensah-api
-    tag: "ac673afd8f8d48651cddd900d604c3059f510410"
+    tag: "dd8d34659ed5cc39c13f01d3a1e97dabaad650c0"
   replicas: 1
 postgres:
   storage: 1Gi
