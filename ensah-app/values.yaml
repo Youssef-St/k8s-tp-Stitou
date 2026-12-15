@@ -1,0 +1,25 @@
+api:
+  image:
+    repository: ensah/api
+    tag: "1.0"
+    pullPolicy: IfNotPresent
+  replicas: 1
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 500m
+      memory: 256Mi
+frontend:
+  image: nginx:1.27
+  replicas: 1
+postgres:
+  image: postgres:16
+  storage: 1Gi
+db:
+  name: tpdb
+  user: tpuser
+  password: tppass123
+gateway:
+  className: eg
