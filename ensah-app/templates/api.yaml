@@ -6,6 +6,7 @@ metadata:
     app: api
     app.kubernetes.io/instance: {{ .Release.Name }}
 spec:
+  progressDeadlineSeconds: 60
   replicas: {{ .Values.api.replicas }}
   selector:
     matchLabels:
